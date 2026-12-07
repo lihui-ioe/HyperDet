@@ -12,7 +12,7 @@ HyperDet combines visible and thermal imagery for object detection. The two stre
 
 <p align="center"><img src="figures/framework.png" width="96%" alt="HyperDet architecture with visible and thermal streams, DCFA, two CAH blocks, and a FullPAD detection pyramid"></p>
 
-**Figure 1. HyperDet architecture.** The detector takes three visible-light channels and one thermal channel and outputs boxes at strides 8, 16, and 32.
+**HyperDet architecture (Fig. 3).** Reproduced from Li et al., *Journal of King Saud University Computer and Information Sciences*, 38, 183 (2026). [Paper](https://doi.org/10.1007/s44443-026-00595-9) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 | Component | Implementation |
 | --- | --- |
