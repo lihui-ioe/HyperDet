@@ -96,3 +96,21 @@ For direct PyTorch inference, use `load_hyperdet()` from [hyperdet.py](hyperdet.
 
 HyperDet integrates with [YOLOv11-RGBT](https://github.com/wandahangFY/YOLOv11-RGBT) and uses the FullPAD gated distribution operation described by [YOLOv13](https://github.com/iMoonLab/YOLOv13). The upstream YOLOv11-RGBT framework is distributed under its own AGPL-3.0 license.
 
+## Cite this work
+
+If you use HyperDet in your research, please cite [the published paper](https://doi.org/10.1007/s44443-026-00595-9).
+
+```bibtex
+@article{li2026hyperdet,
+  author  = {Li, Hui and Ma, Jianbo and Zhang, Jianlin and Luo, Hui
+             and Zuo, Haorui and Wu, Yunhao and Tan, Tong},
+  title   = {{HyperDet}: Cross-modal hypergraph fusion for enhanced object detection in {UAV} imagery},
+  journal = {Journal of King Saud University Computer and Information Sciences},
+  year    = {2026},
+  volume  = {38},
+  number  = {5},
+  eid     = {183},
+  doi     = {10.1007/s44443-026-00595-9}
+}
+```
+
