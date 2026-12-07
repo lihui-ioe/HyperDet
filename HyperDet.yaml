@@ -1,5 +1,6 @@
 # Parameters
-nc: 8  # number of classes
+nc: 8  # Default class count when building without a checkpoint.
+scale: s
 scales: # model compound scaling constants
   # [depth, width, max_channels]
   n: [0.50, 0.25, 1024]

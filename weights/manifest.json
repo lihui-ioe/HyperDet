@@ -1,0 +1,83 @@
+[
+  {
+    "dataset": "dronevehicle",
+    "file": "hyperdet-s-dronevehicle.pt",
+    "model": "HyperDet-S",
+    "classes": [
+      "car",
+      "freight car",
+      "truck",
+      "bus",
+      "van"
+    ],
+    "seed": 33,
+    "run": "run-1",
+    "best_epoch": 230,
+    "validation_mAP50": 0.87459,
+    "validation_mAP50_95": 0.67075,
+    "sha256": "26f549f4263f361e406869935e2ab6c28706ff8f387b8bc301a8bafe9b11ec05",
+    "original_sha256": "c63cd0d1033b8a2011e15bc0f75da8697a04831aaf694287bb4b8e0cf97c1685",
+    "bytes": 23878818
+  },
+  {
+    "dataset": "llvip",
+    "file": "hyperdet-s-llvip.pt",
+    "model": "HyperDet-S",
+    "classes": [
+      "person"
+    ],
+    "seed": 33,
+    "run": "run-1",
+    "best_epoch": 149,
+    "validation_mAP50": 0.96592,
+    "validation_mAP50_95": 0.66501,
+    "sha256": "7f97c92403ab37497c85564440a14a6c621c634abc57d5418ae5c91f20c0a0df",
+    "original_sha256": "a698c8060879929001d056e55583526aad90af2187e270e32d8157eb1ded950c",
+    "bytes": 23870094
+  },
+  {
+    "dataset": "vedai1024",
+    "file": "hyperdet-s-vedai1024.pt",
+    "model": "HyperDet-S",
+    "classes": [
+      "car",
+      "pickup",
+      "camp",
+      "truck",
+      "tractor",
+      "other",
+      "boat",
+      "van"
+    ],
+    "seed": 33,
+    "run": "run-2",
+    "best_epoch": 127,
+    "validation_mAP50": 0.81825,
+    "validation_mAP50_95": 0.52913,
+    "sha256": "dffd9a4ee8716df1d8c2386a9517a28619aa5ab04c94d89a65e0acea2630af5c",
+    "original_sha256": "f621f932d116e8a9f15fbeeb06020af51748f1c1816f36a7c3b902c00ef4d3f1",
+    "bytes": 23878718
+  },
+  {
+    "dataset": "rgbt-tiny",
+    "file": "hyperdet-s-rgbt-tiny.pt",
+    "model": "HyperDet-S",
+    "classes": [
+      "ship",
+      "car",
+      "cyclist",
+      "pedestrian",
+      "bus",
+      "drone",
+      "plane"
+    ],
+    "seed": 33,
+    "run": "run-3",
+    "best_epoch": 92,
+    "validation_mAP50": 0.43507,
+    "validation_mAP50_95": 0.19467,
+    "sha256": "1a76a04144ea42b6481e395f1494f06f07cd5eb26b25328b1c99a5180bd2a82f",
+    "original_sha256": "b13e2e68678457fdc63bebcab8f698801134c8f16355c90705d7f412a82bae9e",
+    "bytes": 23877950
+  }
+]
